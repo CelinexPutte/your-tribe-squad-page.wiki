@@ -1,4 +1,4 @@
-# Gedragscriteria
+Tijdens deze leertaak ben ik met de volgende gedragscriteria bezig geweest:
 
 **Je volgt binnen projecten de aangeboden fasering van de development-lifecycle:**
 
