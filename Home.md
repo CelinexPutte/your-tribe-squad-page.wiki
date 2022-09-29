@@ -60,11 +60,10 @@ Javascript:
 
 # Integreren 
 
-Project is klaar, iedereen merged zijn laatste stukje naar "main" page dan zetten we het live. We zetten de link in de beschrijving zodat iedereen onze site kan bezoeken.
+Het project is klaar, iedereen merged zijn laatste stukje naar de "main" page en dan zetten we het live. We zetten de link in de beschrijving zodat iedereen onze site kan bezoeken.
 
 # Testen
 
 We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is, buttons werken niet en het lukt niet dat de kaarten omhoog gaan. We gaan opnieuw naar bouwen en later weer testen. 
 
-
-Wij zijn doorgegaan met testen nadat de media queries en stukje javascript is toegevoegd. Buttons werken en kaarten bewegen mee zoals het moet. Alles werkt zoals het moet en iedereen is tevreden met de squad page.  
+We zijn doorgegaan met testen nadat de media queries en een stukje javascript zijn toegevoegd. De knop werkt en de kaarten bewegen mee zoals het moet. Alles werkt en iedereen is tevreden met de squadpage.  
