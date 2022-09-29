@@ -32,7 +32,7 @@ Schetsen die wij hebben gemaakt tijdens project:
 ![schets magic universe](https://user-images.githubusercontent.com/94745953/191831950-31037305-7ff0-467a-bfb9-1d867dce5112.jpg)
 ![schets magic universe versie 2](https://user-images.githubusercontent.com/112859814/191830272-2b7e27de-4258-4713-8786-b7ef7db0121c.jpg)
 
-## Breakdownschets
+**Breakdownschets**
 ![schets celine](https://user-images.githubusercontent.com/94745953/191910245-b29564b9-0d41-418a-a0ae-0d33eb526ce5.jpeg)
 
 # Bouwen 
